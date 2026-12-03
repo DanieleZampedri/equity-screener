@@ -1,0 +1,23 @@
+# secrets
+.env
+*.env
+
+# never commit real spreadsheets
+*.xlsx
+!sample_data/sample_model.xlsx
+~$*
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# local files
+output/
+*.log
+.DS_Store

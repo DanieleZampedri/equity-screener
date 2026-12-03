@@ -1,0 +1,526 @@
+{
+ "note": "Fictional data",
+ "rates_to_usd": {
+  "EUR": 1.1,
+  "GBP": 1.3,
+  "CHF": 1.15
+ },
+ "workbooks": {
+  "DEMO:AUR": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "EUR"
+    },
+    "named_values": {
+     "fv_mid": 153.54,
+     "_unlevered_fcf_5y_cagr": 8.9
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 447.68
+       },
+       "I256": {
+        "value": 481.21
+       },
+       "E368": {
+        "value": 495.65
+       },
+       "I368": {
+        "value": 614.7
+       },
+       "E224": {
+        "value": -592.88
+       },
+       "E222": {
+        "value": 378.37
+       }
+      }
+     }
+    }
+   },
+   "ebitda-multiples": {
+    "properties": {
+     "trading_currency": "EUR"
+    },
+    "named_values": {
+     "fv_mid": 115.62
+    }
+   }
+  },
+  "DEMO:BOR": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 108.08,
+     "_unlevered_fcf_5y_cagr": 7.7
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1931.54
+       },
+       "I256": {
+        "value": 2258.5
+       },
+       "E368": {
+        "value": 2326.26
+       },
+       "I368": {
+        "value": 2465.69
+       },
+       "E224": {
+        "value": -838.51
+       },
+       "E222": {
+        "value": 1286.49
+       }
+      }
+     }
+    }
+   },
+   "ebitda-multiples": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 139.08
+    }
+   }
+  },
+  "DEMO:CIN": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "GBp"
+    },
+    "named_values": {
+     "fv_mid": 23014.01,
+     "_unlevered_fcf_5y_cagr": -5.93
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1323.76
+       },
+       "I256": {
+        "value": 1937.54
+       },
+       "E368": {
+        "value": 1995.66
+       },
+       "I368": {
+        "value": 2074.37
+       },
+       "E224": {
+        "value": -1297.64
+       },
+       "E222": {
+        "value": 505.14
+       }
+      }
+     }
+    }
+   },
+   "ebitda-multiples": {
+    "properties": {
+     "trading_currency": "GBp"
+    },
+    "named_values": {
+     "fv_mid": 18811.92
+    }
+   }
+  },
+  "DEMO:EMB": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "CHF"
+    },
+    "named_values": {
+     "fv_mid": 107.45,
+     "_unlevered_fcf_5y_cagr": -2.04
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1424.0
+       },
+       "I256": {
+        "value": 1916.08
+       },
+       "E368": {
+        "value": 1973.56
+       },
+       "I368": {
+        "value": 2602.18
+       },
+       "E224": {
+        "value": -3449.98
+       },
+       "E222": {
+        "value": 1186.4
+       }
+      }
+     }
+    }
+   },
+   "ebitda-multiples": {
+    "properties": {
+     "trading_currency": "CHF"
+    },
+    "named_values": {
+     "fv_mid": 67.84
+    }
+   }
+  },
+  "DEMO:FJD": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "EUR"
+    },
+    "named_values": {
+     "fv_mid": 20.4,
+     "_unlevered_fcf_5y_cagr": -1.17
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1863.28
+       },
+       "I256": {
+        "value": 2360.92
+       },
+       "E368": {
+        "value": 2431.75
+       },
+       "I368": {
+        "value": 2760.38
+       },
+       "E224": {
+        "value": -1363.2
+       },
+       "E222": {
+        "value": 885.92
+       }
+      }
+     }
+    }
+   },
+   "pb-multiples": {
+    "properties": {
+     "trading_currency": "EUR"
+    },
+    "named_values": {
+     "fv_mid": 25.09
+    }
+   }
+  },
+  "DEMO:GRN": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 108.14,
+     "_unlevered_fcf_5y_cagr": 17.9
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1403.91
+       },
+       "I256": {
+        "value": 2153.13
+       },
+       "E368": {
+        "value": 2217.73
+       },
+       "I368": {
+        "value": 2669.82
+       },
+       "E224": {
+        "value": -722.35
+       },
+       "E222": {
+        "value": 634.27
+       }
+      }
+     }
+    }
+   },
+   "pb-multiples": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 112.41
+    }
+   }
+  },
+  "DEMO:HRB": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "GBp"
+    },
+    "named_values": {
+     "fv_mid": 13301.2,
+     "_unlevered_fcf_5y_cagr": -1.15
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 578.48
+       },
+       "I256": {
+        "value": 721.84
+       },
+       "E368": {
+        "value": 743.49
+       },
+       "I368": {
+        "value": 905.31
+       },
+       "E224": {
+        "value": -3838.36
+       },
+       "E222": {
+        "value": 1326.19
+       }
+      }
+     }
+    }
+   },
+   "pb-multiples": {
+    "properties": {
+     "trading_currency": "GBp"
+    },
+    "named_values": {
+     "fv_mid": 9790.89
+    }
+   }
+  },
+  "DEMO:IRS": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 99.86,
+     "_unlevered_fcf_5y_cagr": 0.43
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1620.02
+       },
+       "I256": {
+        "value": 2157.06
+       },
+       "E368": {
+        "value": 2221.77
+       },
+       "I368": {
+        "value": 3020.71
+       },
+       "E224": {
+        "value": -2356.24
+       },
+       "E222": {
+        "value": 100.8
+       }
+      }
+     }
+    }
+   },
+   "pb-multiples": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": "NM"
+    }
+   }
+  },
+  "DEMO:JNP": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "EUR"
+    },
+    "named_values": {
+     "fv_mid": 12.2,
+     "_unlevered_fcf_5y_cagr": 4.36
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1177.58
+       },
+       "I256": {
+        "value": 1125.03
+       },
+       "E368": {
+        "value": 1158.78
+       },
+       "I368": {
+        "value": 1566.35
+       },
+       "E224": {
+        "value": -3180.42
+       },
+       "E222": {
+        "value": 279.75
+       }
+      }
+     }
+    }
+   },
+   "pb-multiples": {
+    "properties": {
+     "trading_currency": "EUR"
+    },
+    "named_values": {
+     "fv_mid": 25.94
+    }
+   }
+  },
+  "DEMO:KEY": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 131.47,
+     "_unlevered_fcf_5y_cagr": -2.16
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1992.24
+       },
+       "I256": {
+        "value": 2828.78
+       },
+       "E368": {
+        "value": 2913.65
+       },
+       "I368": {
+        "value": 3527.91
+       },
+       "E224": {
+        "value": -2311.52
+       },
+       "E222": {
+        "value": 269.41
+       }
+      }
+     }
+    }
+   },
+   "pb-multiples": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 124.14
+    }
+   }
+  },
+  "DEMO:LAN": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "CHF"
+    },
+    "named_values": {
+     "fv_mid": 119.88,
+     "_unlevered_fcf_5y_cagr": 16.32
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 513.37
+       },
+       "I256": {
+        "value": 559.78
+       },
+       "E368": {
+        "value": 576.58
+       },
+       "I368": {
+        "value": 756.29
+       },
+       "E224": {
+        "value": -1249.83
+       },
+       "E222": {
+        "value": 285.24
+       }
+      }
+     }
+    }
+   },
+   "pb-multiples": {
+    "properties": {
+     "trading_currency": "CHF"
+    },
+    "named_values": {
+     "fv_mid": 116.98
+    }
+   }
+  },
+  "DEMO:MDW": {
+   "dcf-growth-exit-5yr": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 159.2,
+     "_unlevered_fcf_5y_cagr": 0.82
+    },
+    "sheets": {
+     "5 Year DCF - Growth Exit": {
+      "cells": {
+       "D256": {
+        "value": 1566.52
+       },
+       "I256": {
+        "value": 2253.74
+       },
+       "E368": {
+        "value": 2321.35
+       },
+       "I368": {
+        "value": 3364.55
+       },
+       "E224": {
+        "value": -844.46
+       },
+       "E222": {
+        "value": 663.67
+       }
+      }
+     }
+    }
+   },
+   "pb-multiples": {
+    "properties": {
+     "trading_currency": "USD"
+    },
+    "named_values": {
+     "fv_mid": 155.0
+    }
+   }
+  }
+ }
+}
